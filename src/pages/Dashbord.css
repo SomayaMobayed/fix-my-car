@@ -1,0 +1,299 @@
+:root{
+  --black_color:#061410;
+  --gray-color:#6F7573;
+  --primary-color:#35AF8B;
+  --white-color:rgb(255, 255, 255);
+  --light-color: #F3FBF9;
+}
+.base-button{
+  color: var(--primary-color);
+font-family: Alexandria;
+font-size: 14px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+background-color: var(--white-color);
+border-radius: 40px;
+border: 2px solid var(--primary-color);
+width: 173px;
+height: 49px;
+padding:16px;
+}
+.base-button:hover {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+.dashboard {
+    background-color: var(--light-color);
+}
+.dashboard-nav {
+  background-color: var(--light-color); /* خلفية فاتحة */
+  border-bottom: 2px solid var(--primary-color); /* خط سفلي بلون أساسي */
+  padding: 10px 20px; /* مسافة داخلية */
+  position: sticky; /* يبقى مثبت أعلى الصفحة */
+  top: 0;
+  z-index: 1000; /* فوق باقي العناصر */
+}
+
+.dashboard-nav .logo img {
+  max-height: 60px; /* حجم مناسب للشعار */
+}
+
+.dashboard-nav .user-menu {
+  color: var(--black_color);
+  font-family: Alexandria, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dashboard-nav .user-menu span {
+  margin-left: 8px;
+  color: var(--black_color); /* لون النص */
+}
+
+.dashboard-nav .user-menu svg {
+  color: var(--primary-color); /* أيقونة المستخدم بلون أساسي */
+}
+.welcome-header {
+  position: relative;
+  background-color: var(--light-color);
+  padding: 60px 20px;
+}
+
+.welcome-header .overlay {
+  background: rgba(53, 175, 139, 0.05); /* طبقة شفافة بلون أساسي */
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.welcome-header h1 {
+  font-family: Alexandria, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--black_color);
+  margin-bottom: 16px;
+}
+
+.welcome-header p {
+  font-size: 18px;
+  color: var(--gray-color);
+  margin-bottom: 24px;
+}
+
+.welcome-header .welcome-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.welcome-header .welcome-image:hover {
+  transform: scale(1.03); /* تكبير بسيط عند المرور */
+}
+.stat-card {
+  text-align: center;
+  background-color: var(--white-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.stat-card h5 {
+  font-family: Alexandria, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gray-color);
+  margin-bottom: 12px;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0;
+}
+.main-content {
+  padding: 40px 20px;
+  background-color: var(--light-color);
+  border-radius: 12px;
+}
+.section-header h2 {
+  font-family: Alexandria, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--black_color);
+}
+
+.car-card {
+  text-align: center;
+  background-color: var(--white-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.car-card .card-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--black_color);
+  margin-bottom: 4px;
+}
+
+.car-card .card-text {
+  font-size: 14px;
+  color: var(--black_color);
+  margin-bottom: 16px;
+}/* البطاقة الموحدة للسيارات وطلبات التصليح */
+.car-card,
+.card.shadow-sm {
+  text-align: center;
+  background-color: #e8f5e9; /* أخضر فاتح بسيط */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+/* تأثير عند المرور */
+.car-card:hover,
+.card.shadow-sm:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* عنوان البطاقة */
+.car-card .card-title,
+.card.shadow-sm .card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2e7d32; /* أخضر غامق */
+  margin-bottom: 8px;
+}
+
+/* نصوص البطاقة */
+.car-card .card-text,
+.card.shadow-sm .card-text {
+  font-size: 14px;
+  color: #33691e; /* أخضر داكن للنص */
+  margin-bottom: 16px;
+}
+
+/* زر الحذف */
+button.btn-danger {
+  background-color: #e74c3c;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button.btn-danger:hover {
+  background-color: #c0392b;
+}
+/* الهيدر */
+.modal-header-custom {
+  background-color: #1e2a38;
+  color: #fff;
+}
+
+/* الحقول */
+.custom-input {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  transition: border-color 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* الأزرار */
+.cancel-btn {
+  background-color: #7f8c8d;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.cancel-btn:hover {
+  background-color: #636e72;
+}
+
+.save-btn {
+  background-color: #27ae60;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.save-btn:hover {
+  background-color: #219150;
+}
+/* الهيدر */
+.modal-header-custom {
+  background-color: #1e2a38;
+  color: #fff;
+}
+
+/* صندوق السيارة المختارة */
+.selected-car-box {
+  background-color: #f1f8e9; /* أخضر فاتح */
+  border: 1px solid #c5e1a5;
+}
+
+/* الحقول */
+.custom-input {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  transition: border-color 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* الأزرار */
+.cancel-btn {
+  background-color: #7f8c8d;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.cancel-btn:hover {
+  background-color: #636e72;
+}
+
+.confirm-btn {
+  background-color: #27ae60;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.confirm-btn:hover {
+  background-color: #219150;
+}
+.btn-piece {
+  background-color: #a6c5b7; /* أزرق فاتح جداً */
+  color: #40c66f;           /* نص داكن */
+  border: none;
+}
+
+.btn-piece:hover {
+  background-color: #aed6f1; /* عند المرور */
+}
